@@ -1,0 +1,6 @@
+{
+  "name": "FríoFlow WMS — Priorización de Reaprovisionamiento",
+  "description": "Herramienta logística para depósitos refrigerados: priorización de reaprovisionamiento por ventanas críticas de despacho, grupos de sucursales, clasificación ABC y ofertas activas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
